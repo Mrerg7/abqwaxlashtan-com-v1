@@ -14,7 +14,7 @@ Before any money moves, confirm ownership: the WHOIS record, the nameservers, an
 
 ## 2. Settle through escrow, never wire-to-stranger
 
-**Escrow.com** is the industry standard for domain sales. The buyer deposits funds, the seller transfers the domain, and escrow releases payment only after the transfer confirms. Neither side carries the counterparty risk alone.
+An escrow provider chosen by buyer and seller is the standard safeguard for domain sales. The buyer deposits funds, the seller transfers the domain, and escrow releases payment only after the transfer confirms. Neither side carries the counterparty risk alone.
 
 Ask for escrow up front. A seller who resists is not a seller you want.
 
@@ -29,6 +29,6 @@ Once escrow clears, the domain pushes or transfers into *your* registrar account
 - Escrow named explicitly before you have to ask
 - Delivery and return terms in plain language
 
-That is the bar [ABQWaxLashTan.com](/) is listed against: **$43,000 USD**, clean title, Escrow.com protected, response within 1–2 business days.
+That is the bar [ABQWaxLashTan.com](/) is listed against: serious offers considered, clean title, transfer through an escrow provider chosen by buyer and seller, response within 1–2 business days.
 
-Serious inquiries: **[sales@desertrich.com](mailto:sales@desertrich.com?subject=Domain%20Inquiry%3A%20ABQWaxLashTan.com)** or the [acquisition section](/#acquisition).
+Serious inquiries: **[sales@desertrich.com](mailto:sales@desertrich.com?subject=Offer%3A%20abqwaxlashtan.com)** or the [acquisition section](/#acquisition).

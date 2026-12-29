@@ -1,0 +1,4 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://imagedelivery.net https://customer-wa9cpywo3l4jte5c.cloudflarestream.com; media-src 'self' blob: https://customer-wa9cpywo3l4jte5c.cloudflarestream.com; connect-src 'self' blob: https://customer-wa9cpywo3l4jte5c.cloudflarestream.com https://cloudflareinsights.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self' mailto:

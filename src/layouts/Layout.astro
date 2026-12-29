@@ -27,8 +27,8 @@ interface Props {
 }
 
 const {
-  title = `${SITE.domain} | Albuquerque Wax, Lash & Tan Domain — ${SITE.priceDisplay}`,
-  description = `${SITE.domain} is the exact-match .com for Albuquerque waxing, lashes, and spray tan. Offered at ${SITE.priceDisplay} USD, escrow-protected via Escrow.com.`,
+  title = `${SITE.domain} | Albuquerque Wax, Lash & Tan Domain for Sale`,
+  description = `${SITE.domain} is the exact-match .com for Albuquerque waxing, lashes, and spray tan. Serious offers considered.`,
   ogImage = SITE.ogImage,
   ogType = 'website',
   robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
@@ -83,10 +83,10 @@ const articleSchema =
         image: ogImage,
         datePublished: article?.publishedTime,
         dateModified: article?.modifiedTime ?? article?.publishedTime,
-        author: { '@type': 'Organization', name: SITE.seller, url: SITE.url },
+        author: { '@type': 'Organization', name: SITE.domain, url: SITE.url },
         publisher: {
           '@type': 'Organization',
-          name: SITE.seller,
+          name: SITE.domain,
           url: SITE.url,
           logo: { '@type': 'ImageObject', url: `${SITE.url}/favicon.svg` },
         },
@@ -100,25 +100,20 @@ const videoSchema = {
   '@context': 'https://schema.org',
   '@type': 'VideoObject',
   name: `${SITE.domain} — Albuquerque wax, lash & tan domain showcase`,
-  description: `Studio atmosphere video for ${SITE.domain}, the exact-match Albuquerque wax, lash, and tan domain offered at ${SITE.priceDisplay}.`,
+  description: `Studio atmosphere video for ${SITE.domain}, the exact-match Albuquerque wax, lash, and tan domain, which is for sale.`,
   thumbnailUrl: [streamPoster, ogImage],
   uploadDate: SITE.datePublished,
   contentUrl: streamManifest,
   embedUrl: SITE.url,
-  publisher: { '@type': 'Organization', name: SITE.seller, url: SITE.url },
+  publisher: { '@type': 'Organization', name: SITE.domain, url: SITE.url },
 };
 
 const howToSchema = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
   name: `How to buy ${SITE.domain}`,
-  description: `Acquire ${SITE.domain} through an Escrow.com-protected transfer at ${SITE.priceDisplay}.`,
+  description: `Acquire ${SITE.domain} through a transfer handled by an escrow provider chosen by buyer and seller. Serious offers considered.`,
   totalTime: 'P5D',
-  estimatedCost: {
-    '@type': 'MonetaryAmount',
-    currency: SITE.priceCurrency,
-    value: SITE.price,
-  },
   step: [
     {
       '@type': 'HowToStep',
@@ -131,7 +126,7 @@ const howToSchema = {
       '@type': 'HowToStep',
       position: 2,
       name: 'Secure escrow',
-      text: 'Funds are held by Escrow.com until both sides confirm the transfer.',
+      text: 'Funds are held by an escrow provider chosen by buyer and seller until both sides confirm the transfer.',
     },
     {
       '@type': 'HowToStep',
@@ -146,7 +141,7 @@ const baseSchemas: Record<string, unknown>[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: SITE.seller,
+    name: SITE.domain,
     url: SITE.url,
     logo: `${SITE.url}/favicon.svg`,
     email: SITE.email,
@@ -167,7 +162,7 @@ const baseSchemas: Record<string, unknown>[] = [
     url: SITE.url,
     description,
     inLanguage: 'en-US',
-    publisher: { '@type': 'Organization', name: SITE.seller },
+    publisher: { '@type': 'Organization', name: SITE.domain },
   },
   {
     '@context': 'https://schema.org',
@@ -189,51 +184,14 @@ const baseSchemas: Record<string, unknown>[] = [
   },
   {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'Thing',
     name: `${SITE.domain} Premium Domain Name`,
-    description: `Exact-match .com domain for Albuquerque — city code ABQ plus wax, lash, and tan in one hostname. Available for acquisition at ${SITE.priceDisplay}.`,
+    description: `Exact-match .com domain for Albuquerque — city code ABQ plus wax, lash, and tan in one hostname. Serious offers considered.`,
     url: SITE.url,
     category: 'Premium Domain Name',
     sku: SITE.domain.toLowerCase(),
     image: [ogImage],
     brand: { '@type': 'Brand', name: SITE.domain },
-    offers: {
-      '@type': 'Offer',
-      url: `${SITE.url}/#acquisition`,
-      price: SITE.price,
-      priceCurrency: SITE.priceCurrency,
-      availability: 'https://schema.org/InStock',
-      itemCondition: 'https://schema.org/NewCondition',
-      priceValidUntil: SITE.priceValidUntil,
-      validFrom: SITE.datePublished,
-      eligibleTransactionType: 'https://schema.org/FullPurchaseTransaction',
-      seller: { '@type': 'Organization', name: SITE.seller, url: SITE.url, email: SITE.email },
-      hasMerchantReturnPolicy: {
-        '@type': 'MerchantReturnPolicy',
-        applicableCountry: 'US',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-      },
-      shippingDetails: {
-        '@type': 'OfferShippingDetails',
-        shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: SITE.priceCurrency },
-        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          handlingTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 5,
-            unitCode: 'DAY',
-          },
-          transitTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 0,
-            unitCode: 'DAY',
-          },
-        },
-      },
-    },
   },
   videoSchema,
   howToSchema,
@@ -259,7 +217,7 @@ const allSchemas = [
     <meta name="robots" content={robots} />
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
     <meta name="google-site-verification" content={SITE.googleSiteVerification} />
-    <meta name="author" content={SITE.seller} />
+    <meta name="author" content="abqwaxlashtan.com" />
     <meta name="format-detection" content="telephone=no" />
     {canonicalUrl && <link rel="alternate" hreflang="en" href={canonicalUrl} />}
     {canonicalUrl && <link rel="alternate" hreflang="x-default" href={canonicalUrl} />}
@@ -320,11 +278,11 @@ const allSchemas = [
       href="/#acquisition"
       class="fixed inset-x-0 bottom-0 z-50 flex min-h-14 items-center justify-between gap-4 border-t border-white/10 bg-accent-950/95 px-4 py-3 backdrop-blur-md sm:hidden"
       style="padding-bottom: max(0.75rem, env(safe-area-inset-bottom));"
-      aria-label={`Inquire about ${SITE.domain} — ${SITE.priceDisplay}`}
+      aria-label={`Make an offer on ${SITE.domain}`}
     >
       <span class="leading-tight">
         <span class="block text-xs uppercase tracking-widestx text-brand-400">Domain for sale</span>
-        <span class="block font-display text-lg font-semibold text-brand-300">{SITE.priceDisplay}</span>
+        <span class="block font-display text-lg font-semibold text-brand-300">Serious offers considered</span>
       </span>
       <span class="inline-flex min-h-11 items-center rounded-full bg-brand-500 px-5 text-sm font-medium text-white">
         Inquire

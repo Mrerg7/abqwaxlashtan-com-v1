@@ -23,6 +23,6 @@ A local brand that wants geography and category in the URL — [a boutique studi
 
 ## The offer
 
-ABQWaxLashTan.com — offered at **$43,000 USD**, escrow-protected via Escrow.com, clean title, transfer typically within 0–5 business days of cleared payment.
+ABQWaxLashTan.com is for sale — serious offers considered. Transfers go through an escrow provider chosen by buyer and seller. Clean title, transfer typically within 0–5 business days of cleared payment.
 
-Serious inquiries: **[sales@desertrich.com](mailto:sales@desertrich.com?subject=Domain%20Inquiry%3A%20ABQWaxLashTan.com)** or the [acquisition section](/#acquisition).
+Serious inquiries: **[sales@desertrich.com](mailto:sales@desertrich.com?subject=Offer%3A%20abqwaxlashtan.com)** or the [acquisition section](/#acquisition).

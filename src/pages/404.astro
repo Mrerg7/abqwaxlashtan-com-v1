@@ -7,7 +7,7 @@ import { SITE, ACQUISITION_MAILTO } from '../config/site';
 
 <Layout
   title={`Page not found | ${SITE.name}`}
-  description={`The page you are looking for does not exist. Return to the ${SITE.name} homepage — ${SITE.domain} is for sale at ${SITE.priceDisplay}.`}
+  description={`The page you are looking for does not exist. Return to the ${SITE.name} homepage — ${SITE.domain} is for sale. Serious offers considered.`}
   canonical={false}
   robots="noindex, follow"
 >
@@ -24,10 +24,10 @@ import { SITE, ACQUISITION_MAILTO } from '../config/site';
       <div class="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
         <a href="/" class="btn-primary">Back to homepage</a>
         <a
-          href={ACQUISITION_MAILTO('Domain Inquiry: ABQWaxLashTan.com', `Domain: ${SITE.domain} (asking ${SITE.priceDisplay})`)}
+          href="mailto:sales@desertrich.com?subject=Offer%3A%20abqwaxlashtan.com"
           class="btn-outline"
         >
-          Inquire — {SITE.priceDisplay}
+          Make an Offer
         </a>
       </div>
     </section>

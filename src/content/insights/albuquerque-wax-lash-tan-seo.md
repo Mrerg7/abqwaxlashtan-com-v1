@@ -16,7 +16,7 @@ Search engines still reward clarity. When the query is *Albuquerque waxing*, *AB
 
 1. **On-page alignment** — homepage copy, FAQ schema, and insight articles can repeat the same entity (city + services) without keyword stuffing.
 2. **Internal linking** — every insight on this site links back to the [acquisition offer](/#acquisition) and related guides like [why the name works](/insights/why-abqwaxlashtan/) and [geo-domain value](/insights/geo-domain-value/).
-3. **Trust for buyers** — a clean `.com`, Escrow.com settlement, and transparent pricing make the domain itself a commercial asset, not a parked page.
+3. **Trust for buyers** — a clean `.com`, escrow settlement, and a clear offer path make the domain itself a commercial asset, not a parked page.
 
 ## Mobile and Core Web Vitals still matter
 
@@ -24,6 +24,6 @@ A memorable domain does not replace technical SEO. Mobile-friendly layout, reada
 
 ## For operators evaluating the purchase
 
-If you already run chairs in Albuquerque — or plan to — owning the category URL shortens the path from search to booking. Escrow-protected transfer details and FAQ answers live on the [homepage acquisition section](/#acquisition). Asking price: **$43,000 USD**.
+If you already run chairs in Albuquerque — or plan to — owning the category URL shortens the path from search to booking. Escrow-protected transfer details and FAQ answers live on the [homepage acquisition section](/#acquisition). Serious offers considered.
 
-Serious inquiries: **[sales@desertrich.com](mailto:sales@desertrich.com?subject=Domain%20Inquiry%3A%20ABQWaxLashTan.com)**.
+Serious inquiries: **[sales@desertrich.com](mailto:sales@desertrich.com?subject=Offer%3A%20abqwaxlashtan.com)**.

@@ -11,10 +11,10 @@ const currentYear = new Date().getFullYear();
         <p class="font-display text-xl text-white">
           {SITE.domain} <span class="text-brand-300">for sale</span>
         </p>
-        <p class="mt-1 font-display text-2xl font-semibold text-brand-300">{SITE.priceDisplay}</p>
+        <p class="mt-1 font-display text-2xl font-semibold text-brand-300">Serious offers considered</p>
         <p class="mt-1 text-xs uppercase tracking-widestx text-accent-400">Albuquerque · Wax · Lash · Tan</p>
         <a
-          href={`mailto:${SITE.email}?subject=${encodeURIComponent(`Domain Inquiry: ${SITE.domain}`)}`}
+          href="mailto:sales@desertrich.com?subject=Offer%3A%20abqwaxlashtan.com"
           class="mt-4 inline-flex min-h-10 items-center rounded-full bg-brand-500 px-5 text-sm font-medium text-white transition hover:bg-brand-400"
         ><img src="/images/desertrich-mark.webp" alt="" width="28" height="28" loading="lazy" decoding="async" aria-hidden="true" style="width:28px;height:28px;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:0.45rem;box-shadow:0 0 0 1px rgba(244,200,92,0.35);flex-shrink:0;" />
           Make an offer
@@ -29,19 +29,18 @@ const currentYear = new Date().getFullYear();
         <a href="/insights/" class="text-accent-200/80 hover:text-brand-300">Insights</a>
         <a href="/#faq" class="text-accent-200/80 hover:text-brand-300">Buyer FAQ</a>
         <a href="/#acquisition" class="text-accent-200/80 hover:text-brand-300">Domain Inquiry</a>
-        <a href={SITE.escrow} rel="noopener nofollow" target="_blank" class="text-accent-200/80 hover:text-brand-300">Escrow.com</a>
         <a href={`mailto:${SITE.email}`} class="text-accent-200/80 hover:text-brand-300">{SITE.email}</a>
       </nav>
     </div>
 
     <p class="mt-8 max-w-3xl text-xs leading-relaxed text-accent-400">
-      {SITE.domain} is a premium domain name offered for sale by {SITE.seller}. Acquisitions settle through
-      Escrow.com with a clean title transfer to the buyer's registrar. Market references on this site are
-      informational and do not constitute an offer of salon services.
+      abqwaxlashtan.com is an illustrative concept site for a domain name that is for sale, not an operating business.
+      This is a domain-only sale; the transfer is completed through an escrow provider chosen by buyer and seller.
+      Market references on this site are informational and do not constitute an offer of salon services.
     </p>
 
     <div class="mt-8 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-accent-500 sm:flex-row sm:justify-between">
-      <p>© {currentYear} {SITE.name}. All rights reserved.</p>
+      <p>© 2026 abqwaxlashtan.com. All rights reserved.</p>
       <p>Astro · Cloudflare Workers Static Assets · Stream</p>
     </div>
   </div>

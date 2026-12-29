@@ -17,12 +17,12 @@ const faqs = [
     a: `Yes. ${SITE.domain} is a premium domain name available for acquisition from the owner. Serious buyers can email ${SITE.email}. We respond personally within 1–2 business days.`,
   },
   {
-    q: 'What is the asking price?',
-    a: `The listed acquisition price is ${SITE.priceDisplay} USD, one-time, with full ownership and a clean title. Email us if you would like to discuss terms.`,
+    q: 'How are offers handled?',
+    a: `Serious offers considered. Email your offer for full ownership and a clean title, and the owner will respond.`,
   },
   {
     q: 'How do I buy this domain?',
-    a: `Email ${SITE.email} with your offer and timeline. Every transaction is completed through Escrow.com so funds and domain transfer are both protected.`,
+    a: `Email ${SITE.email} with your offer and timeline. Every transaction is completed through an escrow provider chosen by buyer and seller so funds and domain transfer are both protected.`,
   },
   {
     q: 'What does ABQWaxLashTan mean?',
@@ -34,15 +34,15 @@ const faqs = [
   },
   {
     q: 'Is the domain transfer safe?',
-    a: 'Yes. Acquisitions are escrow-protected via Escrow.com. The domain has a clean title and transfers to your registrar account, typically within 0–5 business days after cleared payment.',
+    a: 'Yes. Acquisitions are completed through an escrow provider chosen by buyer and seller. The domain has a clean title and transfers to your registrar account, typically within 0–5 business days after cleared payment.',
   },
   {
     q: 'Will this help with Albuquerque SEO?',
     a: 'Exact-match geo domains align the URL, title, and local queries people already type — Albuquerque waxing, ABQ lashes, spray tan ABQ. Rankings still depend on content, links, and Core Web Vitals, but the hostname removes brand education from the funnel.',
   },
   {
-    q: 'Can I make an offer below $43,000?',
-    a: `Yes. Email ${SITE.email} with your best offer and intended use. Serious, escrow-ready buyers get a personal reply within 1–2 business days.`,
+    q: 'Can I make an offer?',
+    a: `Yes. Serious offers considered. Email ${SITE.email} with your best offer and intended use. Serious, escrow-ready buyers get a personal reply within 1–2 business days.`,
   },
 ];
 
@@ -98,10 +98,10 @@ const posts = (await getCollection('insights', (entry: Insight): entry is Insigh
             </h1>
             <p class="mt-3 max-w-xl text-base leading-relaxed text-accent-100/90 sm:mt-5 sm:text-lg">
               The exact-match .com for Albuquerque waxing, lashes, and spray tan — city, three services, and
-              category in one hostname. Offered at {SITE.priceDisplay}.
+              category in one hostname. Serious offers considered.
             </p>
             <div class="mt-5 flex flex-col gap-2 sm:mt-8 sm:flex-row sm:gap-3">
-              <a href="#acquisition" class="btn-accent pointer-events-auto">Inquire — {SITE.priceDisplay}</a>
+              <a href="#acquisition" class="btn-accent pointer-events-auto">Make an Offer</a>
               <a href="#value" class="btn-secondary pointer-events-auto border-white/30 bg-white/10 text-white backdrop-blur hover:bg-white/20 hover:text-white">Why it is valuable</a>
             </div>
           </div>
@@ -250,7 +250,7 @@ const posts = (await getCollection('insights', (entry: Insight): entry is Insigh
             </div>
             <div class="flex items-baseline justify-between gap-4">
               <dt class="text-sm text-accent-500">Offer</dt>
-              <dd class="font-display text-xl font-semibold text-brand-700 sm:text-2xl">{SITE.priceDisplay}</dd>
+              <dd class="font-display text-xl font-semibold text-brand-700 sm:text-2xl">Serious offers considered</dd>
             </div>
           </dl>
         </div>
@@ -298,15 +298,15 @@ const posts = (await getCollection('insights', (entry: Insight): entry is Insigh
             <h3 class="font-display text-xl font-semibold text-accent-900">.com, clean title</h3>
             <p class="mt-3 text-sm leading-relaxed text-accent-600">
               The category default is .com, and this one is uncluttered: no hyphens, no invented spellings, no
-              second-level noise. Transfers through Escrow.com with a clean title.
+              second-level noise. Transfers through an escrow provider chosen by buyer and seller, with a clean title.
             </p>
           </article>
         </div>
 
         <div class="mt-10 rounded-2xl bg-accent-950 p-6 text-center sm:p-10">
-          <p class="eyebrow text-brand-400">Asking price</p>
-          <p class="mt-3 font-display text-5xl font-semibold text-brand-300 sm:text-6xl">{SITE.priceDisplay}</p>
-          <p class="mt-3 text-sm text-accent-200">A one-time acquisition for the Albuquerque wax, lash, and tan name.</p>
+          <p class="eyebrow text-brand-400">Domain for sale</p>
+          <p class="mt-3 font-display text-4xl font-semibold text-brand-300 sm:text-5xl">Serious offers considered</p>
+          <p class="mt-3 text-sm text-accent-200">The Albuquerque wax, lash, and tan name is available for acquisition.</p>
           <a href="#acquisition" class="btn-accent mt-6 sm:w-auto">Request terms</a>
         </div>
       </div>
@@ -365,7 +365,7 @@ const posts = (await getCollection('insights', (entry: Insight): entry is Insigh
           <p class="mt-4 text-base leading-relaxed text-accent-600 sm:text-lg">
             Everything about the offer, the transfer, and the name. Something missing?
             <a
-              href={ACQUISITION_MAILTO('Domain Inquiry: ABQWaxLashTan.com')}
+              href="mailto:sales@desertrich.com?subject=Offer%3A%20abqwaxlashtan.com"
               class="font-medium text-accent-900 underline decoration-brand-500 underline-offset-4"
             >
               Ask us directly
